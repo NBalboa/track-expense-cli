@@ -1,0 +1,26 @@
+{
+    "name": "expense-tracker",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "build": "npx tsc",
+        "start": "node dist/main.js",
+        "dev": "npx tsc && node dist/main.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "devDependencies": {
+        "@types/node": "^24.3.1",
+        "typescript": "^5.9.2"
+    },
+    "dependencies": {
+        "commander": "^14.0.0"
+    },
+    "bin": {
+        "track": "dist/main.js"
+    }
+}
